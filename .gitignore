@@ -1,0 +1,5 @@
+﻿_server.py
+__pycache__/
+*.pyc
+
+_gh_auth.log
