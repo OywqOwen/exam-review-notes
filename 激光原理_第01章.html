@@ -762,11 +762,13 @@
         <div class="callout formula">
           <div class="callout-title">📐 行波方程、光强与光子参数</div>
           <p>1. <b>单色平面波与球面波</b>（波数 $k = \frac{2\pi}{\lambda} = \frac{\omega}{c}$）：</p>
-          $$E_{\text{平面}} = E_0 \cos(\omega t - kz) = E_0\cos\left[\omega\left(t-\frac{z}{c}\right)\right], \qquad E_{\text{球面}} = \frac{E_0}{r}\cos(\omega t - kr)$$
+          $$E_{\text{平面}} = E_0 \cos(\omega t - kz) = E_0\cos\left[\omega\left(t-\frac{z}{c}\right)\right]$$
+          $$E_{\text{球面}} = \frac{E_0}{r}\cos(\omega t - kr)$$
           <p>2. <b>光强 $I$</b>（光场平方的时间平均值，<b>正比于振幅模平方，不含相位信息</b>，单位 $\text{W/m}^2$）：</p>
           $$I \propto \frac{1}{T}\int_{-T/2}^{T/2} E_0^2 \cos^2(\omega t - kz)\,dt = \frac{E_0^2}{2}$$
           <p>3. <b>光子的能量与动量</b>（粒子性，在发射或吸收光时显著）：</p>
-          $$\varepsilon = h\nu = \frac{hc}{\lambda}\text{（标量）}, \qquad \vec{P} = \frac{h}{2\pi}\vec{k} = \hbar\vec{k},\quad P = \frac{h}{\lambda}\text{（矢量，与波矢同向）}$$
+          $$\varepsilon = h\nu = \frac{hc}{\lambda}\text{（标量）}$$
+          $$\vec{P} = \frac{h}{2\pi}\vec{k} = \hbar\vec{k},\quad P = \frac{h}{\lambda}\text{（矢量，与波矢同向）}$$
           <p style="font-size:0.88rem; color:#475569;">常用常数：$h = 6.63\times 10^{-34}\text{ J}\cdot\text{s}$，$c = 3\times 10^8\text{ m/s}$，$1\text{ eV} = 1.6\times 10^{-19}\text{ J}$。</p>
         </div>
 
@@ -820,7 +822,8 @@
           <div class="callout formula">
             <div class="callout-title">📐 玻尔兹曼分布</div>
             <p><b>适用条件：热平衡状态</b>（$T$ 用开尔文 $\text{K}$，$k=1.38\times 10^{-23}\text{ J/K}$）：</p>
-            $$\frac{n_2}{n_1} = \frac{g_2}{g_1}\exp\left(-\frac{E_2 - E_1}{kT}\right) = \frac{g_2}{g_1}\exp\left(-\frac{h\nu}{kT}\right)$$
+            $$\frac{n_2}{n_1} = \frac{g_2}{g_1}\exp\left(-\frac{E_2 - E_1}{kT}\right)$$
+          $$\frac{n_2}{n_1} = \frac{g_2}{g_1}\exp\left(-\frac{h\nu}{kT}\right)$$
             <p><b>铁律结论</b>：热平衡下 $E_2 &gt; E_1$，恒有 $\frac{n_2}{g_2} &lt; \frac{n_1}{g_1}$，<b>绝不可能自动形成粒子数反转</b>！</p>
           </div>
           <aside class="hw-card">
@@ -835,9 +838,11 @@
             <div class="example-header">✅ 典例精讲（作业 Q1）</div>
             <p><b>解</b>：⚠️ <b>超级易错坑</b>：由 $g_1 = 2g_2$ 得 $\dfrac{g_2}{g_1} = 0.5$，千万别代成 $2$！</p>
             <p>(1) 微波波段：</p>
-            $$\frac{h\nu}{kT} = \frac{6.63\times 10^{-34}\times 3.75\times 10^9}{1.38\times 10^{-23}\times 310} \approx 5.81\times 10^{-4} \implies \frac{n_2}{n_1} = 0.5 e^{-5.81\times 10^{-4}} \approx 0.4997$$
+            $$\frac{h\nu}{kT} = \frac{6.63\times 10^{-34}\times 3.75\times 10^9}{1.38\times 10^{-23}\times 310} \approx 5.81\times 10^{-4}$$
+            $$\frac{n_2}{n_1} = 0.5 e^{-5.81\times 10^{-4}} \approx 0.4997$$
             <p>(2) 可见光波段：$h\nu = \dfrac{hc}{\lambda} = \dfrac{6.63\times 10^{-34}\times 3\times 10^8}{0.65\times 10^{-6}} = 3.06\times 10^{-19}\text{ J}$。</p>
-            $$0.3 = 0.5 e^{-h\nu/(kT)} \implies e^{-h\nu/(kT)} = 0.6 \implies \frac{h\nu}{kT} = -\ln(0.6) \approx 0.5108$$
+            $$0.3 = 0.5 e^{-h\nu/(kT)} \implies e^{-h\nu/(kT)} = 0.6$$
+            $$\frac{h\nu}{kT} = -\ln(0.6) \approx 0.5108$$
             $$T = \frac{3.06\times 10^{-19}}{1.38\times 10^{-23}\times 0.5108} \approx 4.34\times 10^4\text{ K}$$
           </div>
           <aside class="hw-card">
@@ -932,7 +937,8 @@
           </div>
           <p>自发辐射平均寿命（$n_2$ 降至 $1/e$ 的时间）：$\tau = \dfrac{1}{A_{21}}$。且 $\dfrac{A_{21}}{B_{21}} \propto \nu^3$，频率越高越难产生激光！</p>
           <p>热平衡下受激辐射与自发辐射功率之比（等于光子简并度 $\bar{n}$）：</p>
-          $$\frac{P_{\text{受}}}{P_{\text{自}}} = \frac{B_{21}\rho_\nu}{A_{21}} = \frac{1}{e^{h\nu/(kT)}-1} = \bar{n}$$
+          $$\frac{P_{\text{受}}}{P_{\text{自}}} = \frac{B_{21}\rho_\nu}{A_{21}} = \bar{n}$$
+          $$\bar{n} = \frac{1}{e^{h\nu/(kT)}-1}$$
         </div>
 
         <div class="hw-grid">
@@ -1035,7 +1041,8 @@
           <div class="example-box">
             <div class="example-header">✅ 典例精讲（作业 Q8 · 多普勒频移）</div>
             <p><b>解</b>：因 $v \ll c$，由 $\nu \approx \nu_0\left(1\pm \dfrac{v}{c}\right)$ 直接得秒杀公式 $|\Delta\nu| = \nu_0\dfrac{v}{c} = \dfrac{v}{\lambda_0}$：</p>
-            $$|\Delta\nu| = \frac{750}{0.633\times 10^{-6}} \approx 1.185\times 10^9\text{ Hz} = 1.185\text{ GHz}$$
+            $$|\Delta\nu| = \frac{750}{0.633\times 10^{-6}} \approx 1.185\times 10^9\text{ Hz}$$
+          $$|\Delta\nu| = 1.185\text{ GHz}$$
           </div>
           <aside class="hw-card">
             <span class="hw-badge">📄 作业原题 · Q8</span>
@@ -1159,7 +1166,8 @@
               1. 计算指数部分：$\dfrac{\Delta E}{kT} = \dfrac{1.25\times 10^{-18}}{1.38\times 10^{-23}\times 2750} = \dfrac{1.25\times 10^{-18}}{3.795\times 10^{-20}} \approx 32.94$。<br>
               2. 因为 $e^{-32.94} \approx 4.95\times 10^{-15} \ll 1$，故 $N_1 \approx N = 2.5\times 10^{20}$。<br>
               3. 代入 $g_2/g_1 = 2$：
-              $$N_2 \approx 2 \times 2.5\times 10^{20} \times e^{-32.94} \approx 5.0\times 10^{20} \times 4.95\times 10^{-15} \approx 2.48\times 10^6\text{ 个}$$
+              $$N_2 \approx 2 \times 2.5\times 10^{20} \times e^{-32.94}$$
+              $$N_2 \approx 5.0\times 10^{20} \times 4.95\times 10^{-15} \approx 2.48\times 10^6\text{ 个}$$
             </div>
           </details>
         </div>
